@@ -7,44 +7,129 @@
     </head>
 
     <body>
-        <h1>Каталог книг</h1>
- 
-        <p>
-            Найдите следующую книгу для чтения.
-        </p>
+        <header>
+            <h1>Каталог книг</h1>
+            <p>Найдите следующую книгу для чтения.</p>
 
-        <h2>Популярные книги</h2>
+            <nav>
+                <a href="/">Главная</a>
+                <a href="/books">Книги</a>
+                <a href="/about">О нас</a>
+            </nav>
+        </header>
 
-        <div>
-            <h3>Гарри Поттер и философский камень</h3>
-            <img
-                src="images/HarryPotter.jpg"
-                alt="Обложка книги Гарри Поттер и философский камень"
-            >
-            <p>Автор: Дж. К. Роулинг</p>
-            <a href="/books/harry-potter">
-                Подробнее
-            </a>
-        </div>
-        <div>
-            <h3>Четвёртое крыло</h3>
-            <img
-                src="images/FourthWing.jpg"
-                alt="Обложка книги Четвёртое крыло"
-            >
-            <p>Автор: Ребекка Яррос</p>
-            <a href="/books/fourth-wing">
-                Подробнее
-            </a>
-        </div>
+        <main>
+            <form>
+                <div>
+                    <label for="search">
+                        Название книги
+                    </label>
+                    <input
+                        id="search"
+                        type="text"
+                        placeholder="Введите название книги"
+                        minlength="2"
+                        maxlength="100"
+                    >
+                </div>
 
-        <h2>Категории</h2>
+                <div>
+                    <label for="genre">
+                        Жанр
+                    </label>
+                    <select id="genre">
+                        <option value="all">Все жанры</option>
+                        <option value="fantasy">Фантастика</option>
+                        <option value="detective">Детектив</option>
+                        <option value="novel">Роман</option>
+                        <option value="sciencefiction">Научная литература</option>
+                    </select>
+                </div>
 
-        <ul>
-            <li>Фантастика</li>
-            <li>Детективы</li>
-            <li>Романы</li>
-            <li>Научная литература</li>
-        </ul>
+                <div>
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="available"
+                        >
+                        Только доступные книги
+                    </label>
+                </div>
+
+                <div>
+                    <p>Сортировка</p>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="sort"
+                            value="newest"
+                            checked
+                        >
+                        Сначала новые
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="sort"
+                            value="oldest"
+                        >
+                        Сначала старые
+                    </label>
+                </div>
+
+                <button type="submit">
+                    Найти
+                </button>
+
+                <button type="reset">
+                    Сбросить
+                </button>
+            </form>
+
+            <section>
+                <h2>Популярные книги</h2>
+
+                <article>
+                    <h3>Гарри Поттер и философский камень</h3>
+                    <img
+                        src="images/HarryPotter.jpg"
+                        alt="Обложка книги Гарри Поттер и философский камень"
+                    >
+                    <p>Автор: Дж. К. Роулинг</p>
+                    <a href="/books/harry-potter">
+                        Подробнее
+                    </a>
+                </article>
+
+                <article>
+                    <h3>Четвёртое крыло</h3>
+                    <img
+                        src="images/FourthWing.jpg"
+                        alt="Обложка книги Четвёртое крыло"
+                    >
+                    <p>Автор: Ребекка Яррос</p>
+                    <a href="/books/fourth-wing">
+                        Подробнее
+                    </a>
+                </article>
+            </section>
+
+            <aside>
+                <h2>Фильтры</h2>
+                <p>Фильтрация по жанру</p>
+                <ul>
+                    <li>Фантастика</li>
+                    <li>Детективы</li>
+                    <li>Романы</li>
+                    <li>Научная литература</li>
+                </ul>
+            </aside>
+        </main>
+
+        <footer>
+            <p>© 2026 Каталог книг</p>
+        </footer>
     </body>
 </html>
