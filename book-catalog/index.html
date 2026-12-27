@@ -1,185 +1,126 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Каталог книг</title>
+        <title>Book Catalog</title>
     </head>
 
     <body>
         <header>
-            <h1>Каталог книг</h1>
-            <p>Найдите следующую книгу для чтения.</p>
-
-            <nav>
-                <a href="/">Главная</a>
-                <a href="/books">Книги</a>
-                <a href="/about">О нас</a>
-            </nav>
+            <img
+                src="./assets/book.svg"
+                alt="The Library logo"
+            >
+            <h1>The Library</h1>
+            <p>Discover your next favorite book</p>
         </header>
 
         <main>
-            <form>
-                <div>
+            <section>
+                <h2>Discover Your Next Great Read</h2>
+                <p>
+                    Search millions of books, build your personal library, and never lose track of what to read next.
+                </p>
+
+                <form>
                     <label for="search">
-                        Название книги
+                        <img
+                            src="./assets/search.svg"
+                            alt="Search icon"
+                        >
                     </label>
                     <input
                         id="search"
                         type="text"
-                        placeholder="Введите название книги"
-                        minlength="2"
-                        maxlength="100"
+                        placeholder="Search for books by title or author..."
                     >
-                </div>
-
-                <div>
-                    <label for="genre">
-                        Жанр
-                    </label>
-                    <select id="genre">
-                        <option value="all">Все жанры</option>
-                        <option value="fantasy">Фантастика</option>
-                        <option value="detective">Детектив</option>
-                        <option value="novel">Роман</option>
-                        <option value="sciencefiction">Научная литература</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label>
-                        <input
-                            type="checkbox"
-                            name="available"
-                        >
-                        Только доступные книги
-                    </label>
-                </div>
-
-                <div>
-                    <p>Сортировка</p>
-
-                    <label>
-                        <input
-                            type="radio"
-                            name="sort"
-                            value="newest"
-                            checked
-                        >
-                        Сначала новые
-                    </label>
-
-                    <label>
-                        <input
-                            type="radio"
-                            name="sort"
-                            value="oldest"
-                        >
-                        Сначала старые
-                    </label>
-                </div>
-
-                <button type="submit">
-                    Найти
-                </button>
-
-                <button type="reset">
-                    Сбросить
-                </button>
-            </form>
-
-            <section>
-                <h2>Популярные книги</h2>
-
-                <article>
-                    <h3>Гарри Поттер и философский камень</h3>
-                    <img
-                        src="images/HarryPotter.jpg"
-                        alt="Обложка книги Гарри Поттер и философский камень"
-                    >
-                    <p>Автор: Дж. К. Роулинг</p>
-                    <a href="/books/harry-potter">
-                        Подробнее
-                    </a>
-                </article>
-
-                <article>
-                    <h3>Четвёртое крыло</h3>
-                    <img
-                        src="images/FourthWing.jpg"
-                        alt="Обложка книги Четвёртое крыло"
-                    >
-                    <p>Автор: Ребекка Яррос</p>
-                    <a href="/books/fourth-wing">
-                        Подробнее
-                    </a>
-                </article>
-
-                <article>
-                    <h3>Вечеринка в Хеллоуин</h3>
-                    <img
-                        src="images/Hallowe'enParty.jpg"
-                        alt="Обложка книги Вечеринка в Хеллоуин"
-                    >
-                    <p>Автор: Агата Кристи</p>
-                    <a href="/books/halloween-party">
-                        Подробнее
-                    </a>
-                </article>
+                    <button type="submit">
+                        Search
+                    </button>
+                </form>
             </section>
 
             <section>
-                <h2>Список всех книг</h2>
+                <h2>Search Results</h2>
 
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Название</th>
-                            <th>Автор</th>
-                            <th>Жанр</th>
-                            <th>Год</th>
-                        </tr>
-                    </thead>
+                <article>
+                    <img
+                        src="./images/HarryPotter.jpg"
+                        alt="Book cover of Harry Potter and the Philosopher's Stone"
+                    >
+                    <button type="button" aria-label="Add to favorites">
+                        <img
+                            src="./assets/heart.svg"
+                            alt="Favorite icon"
+                        >
+                    </button>
+                    <h3>Harry Potter and the Philosopher's Stone</h3>
+                    <p>J. K. Rowling</p>
+                    <p>1997</p>
+                </article>
 
-                    <tbody>
-                        <tr>
-                            <td>Гарри Поттер и философский камень</td>
-                            <td>Дж. К. Роулинг</td>
-                            <td>Фэнтези</td>
-                            <td>1997</td>
-                        </tr>
+                <article>
+                    <img
+                        src="./images/FourthWing.jpg"
+                        alt="Book cover of Fourth Wing"
+                    >
+                    <button type="button" aria-label="Add to favorites">
+                        <img
+                            src="./assets/heart.svg"
+                            alt="Favorite icon"
+                        >
+                    </button>
+                    <h3>Fourth Wing</h3>
+                    <p>Rebecca Yarros</p>
+                    <p>2023</p>
+                </article>
 
-                        <tr>
-                            <td>Четвёртое крыло</td>
-                            <td>Ребекка Яррос</td>
-                            <td>Фэнтези</td>
-                            <td>2023</td>
-                        </tr>
-
-                        <tr>
-                            <td>Вечеринка в Хеллоуин</td>
-                            <td>Агата Кристи</td>
-                            <td>Детектив</td>
-                            <td>1969</td>
-                        </tr>
-                    </tbody>
-                </table>
+                <article>
+                    <img
+                        src="./images/Hallowe'enParty.jpg"
+                        alt="Book cover of Hallowe'en Party"
+                    >
+                    <button type="button" aria-label="Add to favorites">
+                        <img
+                            src="./assets/heart.svg"
+                            alt="Favorite icon"
+                        >
+                    </button>
+                    <h3>Hallowe'en Party</h3>
+                    <p>Agatha Christie</p>
+                    <p>1969</p>
+                </article>
             </section>
 
             <aside>
-                <h2>Фильтры</h2>
-                <p>Фильтрация по жанру</p>
-                <ul>
-                    <li>Фантастика</li>
-                    <li>Детективы</li>
-                    <li>Романы</li>
-                    <li>Научная литература</li>
-                </ul>
+                <img
+                    src="./assets/heart.svg"
+                    alt="Favorites icon"
+                >
+                <h2>Favorites</h2>
+                <p>1 book saved</p>
+
+                <article>
+                    <img
+                        src="./images/HarryPotter.jpg"
+                        alt="Book cover of Harry Potter and the Philosopher's Stone"
+                    >
+                    <h3>Harry Potter and the Philosopher's Stone</h3>
+                    <p>J. K. Rowling</p>
+                    <p>1997</p>
+                    <button type="button" aria-label="Remove from favorites">
+                        <img
+                            src="./assets/heart.svg"
+                            alt="Remove from favorites icon"
+                        >
+                    </button>
+                </article>
             </aside>
         </main>
 
         <footer>
-            <p>© 2026 Каталог книг</p>
+            <p>Powered by Open Library</p>
         </footer>
     </body>
 </html>
